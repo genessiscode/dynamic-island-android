@@ -1,0 +1,17 @@
+# Public release face
+
+This folder is the allowlist for the public repository
+`genessiscode/dynamic-island-android`. It holds distribution files only. Copy its contents to the
+public checkout; never copy anything else.
+
+Allowed:
+- `README.md`
+- `LICENSE`
+- `PRIVACY.md`
+- `CHANGELOG.md`
+- `docs/INSTALL.md`
+- `.gitignore`
+
+Never publish: source, modules, `module-sdk`, templates, tools, catalog JSON, audits, architecture
+notes, screenshots, the SDK or module guides, signing material, build output, personal contact
+details, or any AI reference.

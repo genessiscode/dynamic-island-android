@@ -5,7 +5,7 @@ side punch-holes work too; the hole controls place the island exactly.
 
 ## 1. Install the APK
 
-1. Download `DynamicIsland-1.0.apk` from the [latest release](https://github.com/genessiscode/dynamic-island-android/releases/latest).
+1. Download `DynamicIsland-1.0.1.apk` from the [latest release](https://github.com/genessiscode/dynamic-island-android/releases/latest).
 2. Open it. Allow your browser or file manager to install unknown apps if Android asks.
 3. Play Protect may warn that the developer is unknown because the app is not on the Play Store.
    Tap **More details**, then **Install anyway**.

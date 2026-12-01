@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 (2 Dec 2026): Shizuku access
+- **ADB access asks Shizuku correctly.** Tapping Tap to allow now opens Shizuku's Allow/Deny
+  dialog; the page updates to Ready after the grant.
+- **Galaxy S24 Ultra verified.** Look scroll 0% jank, tabs 0%, idle CPU 0% with media paused.
+- **Included from 1.0:** the expanded-only one-shot Glow, static Settings previews, software
+  Liquid Glass fallback, and the ADB option gate.
+
 ## 1.0 (1 Dec 2026): Genessis;iLand
 - **First public release.** The app is Genessis;iLand everywhere it is shown: launcher label,
   permission prompts, onboarding, settings, updater, quick-settings tile and the website.

@@ -12,7 +12,7 @@ live around the front camera, and the resting pill hides inside the camera hole.
 
 ## Install
 
-1. Download `DynamicIsland-1.0.apk` from the latest release.
+1. Download `DynamicIsland-1.0.1.apk` from the latest release.
 2. Open it and allow installs from this source if Android asks.
 3. Grant notification access and accessibility access on first launch.
 
